@@ -1,1 +1,1 @@
-##Presentación de la tarea 02
+Presentación de la tarea 02
